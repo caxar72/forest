@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "GGG",
+    "GTG",
+    "GGG"
+  ],
+  "key": {
+    "G": "minecraft:grass_block",
+    "T": "minecraft:redstone_torch"
+  },
+  "result": {
+    "id": "forest_airdrop:forest_airdrop",
+    "count": 1
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "forest_airdrop:item/forest_airdrop"
+  }
+}

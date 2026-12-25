@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "forest_airdrop",
+  "version": "${version}",
+  "name": "Forest Airdrop",
+  "description": "A forest airdrop with a mossy custom barrel menu and sacrifice-based armor upgrades.",
+  "authors": ["caxar72"],
+  "contact": {},
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.caxar72.forestdrop.ForestAirdrop"],
+    "client": ["com.caxar72.forestdrop.client.ForestAirdropClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
